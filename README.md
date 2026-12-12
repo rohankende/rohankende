@@ -131,9 +131,13 @@ CGPA: 7.93/10 \| 2024
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=9528-RK&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=9528-RK&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=9528-RK&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rohankende&show_icons=true&theme=default&hide_border=true)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rohankende&layout=compact&theme=default&hide_border=true)
+
 
 ---
 
