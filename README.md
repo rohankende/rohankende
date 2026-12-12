@@ -53,7 +53,6 @@ Analytics and Business Intelligence.
 **Database & Development Tools**
 
 -   MySQL
--   MongoDB
 -   Jupyter Notebook
 -   VS Code
 -   GitHub
