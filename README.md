@@ -59,7 +59,7 @@ Analytics and Business Intelligence.
 
 ------------------------------------------------------------------------
 
-## 💼 Featured Projects
+## 💼 Featured Project
 
 ### 1. Automated Research Paper Classification
 
